@@ -1,0 +1,391 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="{% static 'css/bootstrap.css' %}">
+  <link rel="stylesheet" href="{% static 'css/all.css' %}">
+  <script src="{% static 'js/bootstrap.bundle.js' %}" ></script>
+  <style>
+    .bg-mycolor1{
+      background-color:#54b226;
+    }
+    .bg-mycolor2{
+      background-color:#f8cb46;
+    }
+    .text-mycolor1{
+      color: #54b226;
+    }
+    .text-mycolor2{
+      color:#f8cb46;
+    }
+    .ic{
+      color: #3e3005;
+      height: 28px;
+      width: 28px;
+      /* border: 1px solid black; */
+      text-align: center;
+      line-height: 28px;
+      justify-content: center;
+    }
+    .ic:hover{
+      transition: 1s;
+      color: white;
+      background-color: #550c0c;
+      border-radius: 5px;
+      
+    }
+    .ic1{
+      color: #3e3805;
+      height: 28px;
+      width: 28px;
+      /* border: 1px solid black; */
+      text-align: center;
+      line-height: 28px;
+      justify-content: center;
+    }
+    .ic1:hover{
+      transition: 1s;
+      color: white;
+      background-color: #1108fe;
+      border-radius: 5px;
+      
+    }
+    .ic2{
+      color: #3e3005;
+      height: 28px;
+      width: 28px;
+      /* border: 1px solid black; */
+      text-align: center;
+      line-height: 28px;
+      justify-content: center;
+    }
+    .ic2:hover{
+      transition: 1s;
+      color: white;
+      background-color: #0c0101;
+      border-radius: 5px;
+      
+    }
+    .ic3{
+      color: #3e3005;
+      height: 28px;
+      width: 28px;
+      /* border: 1px solid black; */
+      text-align: center;
+      line-height: 28px;
+      justify-content: center;
+    }
+    .ic3:hover{
+      transition: 1s;
+      color: white;
+      background-color: #f80505;
+      border-radius: 5px;
+      
+    }
+    .ic4{
+      color: #3e3005;
+      height: 28px;
+      width: 28px;
+      /* border: 1px solid black; */
+      text-align: center;
+      line-height: 28px;
+      justify-content: center;
+    }
+    .ic4:hover{
+      transition: 1s;
+      color: white;
+      background-color: #3f20f0;
+      border-radius: 5px;
+      
+    }
+    .ic5{
+      color: #3e3005;
+      height: 28px;
+      width: 28px;
+      /* border: 1px solid black; */
+      text-align: center;
+      line-height: 28px;
+      justify-content: center;
+    }
+    .ic5:hover{
+      transition: 1s;
+      color: white;
+      background-color: #df0874;
+      border-radius: 5px;
+      
+    }
+    #menu{
+      background-color: transparent !important;
+    }
+    #menu ul li a{
+      color: white !important;
+    }
+    .slider{
+      min-height: 450px;
+      background:linear-gradient(45deg,rgba(0,0,0,.5),rgba(245,0,87,.5)),
+      url("{% static 'images/d.jpg' %}");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment:fixed;
+    }
+    .aboutcontent{
+      font-size: 18px;
+    }
+    .im{
+      height: 150px;
+    }
+    .imgpic{
+      transition: 2s;
+      height: 200px;
+      width: 100%;
+    }
+    .imgpic:hover{
+      transform:scale(1.1);
+      transition: 2s;
+    }
+    .ufooter{
+      min-height: 250px;
+      background-color: black;
+    }
+    .bfooter{
+      height: 50px;
+      background-color: black;
+    }
+    .imgteam{
+     height: 300px;
+     
+
+    }
+    .imgabout{
+      height: 250px;
+    }
+    .catic{
+      height: 60px;
+      width: 60px;
+      font-size: 30px;
+     
+      border: 1px solid black;
+      border-radius: 7px;
+      line-height: 60px;
+      transition: 2s;
+    }
+    .catic:hover{
+      background-color: #F50057;
+      color: white;
+      transition: 2s;
+    }
+
+    .catimg{
+      height: 150px;
+    }
+    .pupularcat:hover{
+      transform:scale(1.1);
+      border: none;
+      transition: 2s;
+    }
+     .pupularcat{
+      border: 0px;
+      transition: 2s;
+     }
+     .txt{
+      height: 50px;
+      margin-bottom: 4%;
+      background: transparent !important;
+      border: none !important;
+      border-bottom: 2px solid white !important;
+      border-radius: 0px !important;
+     }
+     .ta{
+      height: 100px;
+      border-radius: 0px !important;
+      margin-bottom: 4%;
+      background: transparent !important;
+      border: none !important;
+      border-bottom: 2px solid white !important;
+     }
+     ::placeholder{
+      color: white !important;
+     }
+     .btn1{
+      height: 50px !important;
+      color: white !important;
+     }
+     .login{
+      background: rgba(0,0,0,.3);
+      backdrop-filter: blur(5px);
+     }
+     .profileimg{
+      height: 150px;
+      width: 150px;
+      border-radius: 50px;
+      background: rgb(214, 212, 212);
+      border: 1px solid black;
+     }
+     .username{
+      margin-top: 80px;
+     }
+     .serviceic{
+      height: 45px;
+      width: 45px;
+      font-size: 30px ;
+     
+      line-height: 45px;
+      color: #54b226 ;
+      padding-left: 10px;
+     }
+     .cartimg{
+      height:150px ;
+
+     }
+  </style>
+</head>
+<body>
+  <div class="container-fluid">
+<!-- start header section -->
+    <div class="row header">
+      <div class="col-sm-1"></div>
+      <div class="col-sm-10 py-4">
+        <div class="row ">
+          <div class="col-sm-3">
+            <div class="fs-2">Shop<b class="text-mycolor1">ON <i class="fa-solid fa-shop"></i>  </b></div>
+          </div>
+          <div class="col-sm-5"><i class="fa-solid fa-envelope ic"></i>
+            <b> Mail Us</b>
+            krrishsingh2042003@gmail.com 
+          </div>
+          <div class="col-sm-2">
+             <i class="fa-solid fa-phone ic"></i>
+            <b> Call Us</b> <br>
+           +916307354750
+          </div>
+          <div class="col-sm-3 pt-2">
+            <i class="fa-brands fa-square-facebook ic1" style="font-size: 25px;"></i>
+           <i class="fa-brands fa-square-x-twitter ic2"style="font-size: 25px;"></i>
+            <i class="fa-brands fa-square-youtube ic3"  style="font-size: 25px;"></i>
+            <i class="fa-brands fa-linkedin ic4"  style="font-size: 25px;"></i>
+            <i class="fa-brands fa-instagram ic5"  style="font-size: 25px;"></i>
+          </div>
+          <div class="col-sm-2">
+            {% if request.session.email %}
+            <img src="../{{request.session.userpic}}" class="img-thumbnail rounded-circle" style="height: 40px; width: 40px;">
+            <b>{{request.session.name}}</b>
+            {{request.session.email}}
+            {% else %}<img src="../{{request.session.profile}}" class="img-thumbnail rounded-circle" style="height: 40px; width: 40px;">
+            <b>guest@gmail.com</b>
+            {%endif %}
+            <div class="row mx-auto " style="border: 1px groove black; border-radius: 8px;">
+            <a href="/cart/" class="btn bg-mycolor1 text-dark">
+              <span class="position-absolute ">3</span>
+              <i class="fa-solid fa-cart-shopping"></i>
+              Cart 
+            </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-1"></div>
+    </div>
+<!-- end header section -->
+
+<!-- menu section start -->
+     <div class="row menu bg-mycolor1">
+      <div class="col-sm-10 mx-auto">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary" id="menu">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/index/"><i class="fa-solid fa-house"></i> Home</a>
+        </li>
+
+        <!-- url jise call krte hai whi name likenge -->
+        <li class="nav-item">
+          <a class="nav-link" href="/product/"><i class="fa-solid fa-store"></i> Product</a></li>
+        <li class="nav-item">
+          <a class="nav-link" href="/category/"><i class="fa-solid fa-layer-group"></i> category</a></li>       
+          <li class="nav-item">
+          <a class="nav-link" href="/gallery/"> <i class="fa-solid fa-images"></i> Gallery</a></li>
+        <li class="nav-item">
+          <a class="nav-link" href="/cart/"><i class="fa-solid fa-cart-arrow-down"></i> Cart items</a></li>
+        {% if request.session.email %}
+        <li class="nav-item">
+          <a class="nav-link" href="/profile/"><i class="fa-solid fa-id-card"></i> My profile</a></li>
+        <li class="nav-item">
+          <a class="nav-link" href="/orders/"><i class="fa-solid fa-cart-arrow-down"></i> My orders</a></li>
+        <li class="nav-item">
+          <a class="nav-link" href="/logout/"><i class="fa-solid fa-arrow-right-from-bracket"></i> logout</a></li>
+        {% else %}
+        <li class="nav-item">
+          <a class="nav-link" href="/register/"><i class="fa-solid fa-registered"></i> register</a></li>
+        <li class="nav-item">
+          <a class="nav-link" href="/login/"> <i class="fa-solid fa-right-to-bracket"></i> login</a></li>
+        {% endif %} 
+        <li class="nav-item">
+          <a class="nav-link" href="/contact/"> <i class="fa-solid fa-circle-info"></i> Help & Support</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+      </div>
+    </div>
+
+    <!-- menu ending section -->
+       <div class="row">
+      <div class="col-sm-12" style="min-height: 500px;">
+    {% block content %}
+  
+
+    {% endblock %}
+      </div>
+    </div>
+
+   
+
+ <div class="row ufooter">
+      <div class="col-sm-10 mx-auto">
+        <div class="row p-4">
+          <div class="col-sm-3 ps-3 text-light">
+            <h5>About Website</h5>
+            <p style="font-size: 12px;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi rerum maxime temporibus fugiat deleniti cupiditate blanditiis magni tempore ipsum sapiente.</p>
+          </div>
+          <div class="col-sm-3 text-light ps-5">
+            <p><i class="fa-solid fa-arrow-right"></i> Home</p>
+            <p><i class="fa-solid fa-arrow-right"></i> About Us</p>
+            <p><i class="fa-solid fa-arrow-right"></i>Our Team</p>
+            <p><i class="fa-solid fa-arrow-right"></i> Our Services</p>
+            <p><i class="fa-solid fa-arrow-right"></i> Contact Us</p>
+          </div>
+           <div class="col-sm-3 text-light ps-5">
+            <p><i class="fa-solid fa-arrow-right"></i> Home</p>
+            <p><i class="fa-solid fa-arrow-right"></i> About Us</p>
+            <p><i class="fa-solid fa-arrow-right"></i>Our Team</p>
+            <p><i class="fa-solid fa-arrow-right"></i> Our Services</p>
+            <p><i class="fa-solid fa-arrow-right"></i> Contact Us</p>
+          </div>
+          <div class="col-sm-3 text-light">
+            <h5>Get in Touch</h5>
+            <p><i class="fa-solid fa-location-dot"></i> Sector 5 Vikas Nagar , Tedhi Pulia ,Ring Road , Lucknow 226022</p>
+            <p><i class="fa-solid fa-phone"></i> +91,8542975045</p>
+            <p><i class="fa-solid fa-phone"></i> +91,6388598509</p>
+            <p>     <i class="fa-brands fa-square-facebook ic1" style="font-size: 25px; color: white;"></i>
+           <i class="fa-brands fa-square-x-twitter ic2"style="font-size: 25px; color: white;"></i>
+            <i class="fa-brands fa-square-youtube ic3"  style="font-size: 25px; color: white;"></i>
+            <i class="fa-brands fa-linkedin ic4"  style="font-size: 25px; color: white;"></i>
+            <i class="fa-brands fa-instagram ic5"  style="font-size: 25px; color: white;"></i></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row bfooter text-light text-center">
+      <span style="line-height: 50px;">Develop By Er Suraj Mishra &copy;<a href="https://www.techpile.in" target="_blank">Techpile Technology</a></span>
+    </div>
+
+  </div>
+</body>
+</html>

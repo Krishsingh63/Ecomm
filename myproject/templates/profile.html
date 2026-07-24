@@ -1,0 +1,86 @@
+{% extends 'base.html '%}
+{% load static%}
+
+{% block content%}
+{% if not request.session.email %}
+<script>alert("Please login/register to view your profile"); location.href='/login/'</script>
+{% endif %}
+<style>
+    #editprofile {
+        display: none;
+    }
+</style>
+<script>
+    function demo()
+    {
+     document.getElementById("editprofile").style.display = "block";
+    }
+</script>
+<div class="row py-2">
+    <p class="fs-3 text-center">User<b class="text-warning">Profile</b></p>
+    {% for r in data %}
+    <div class="col-sm-10 mx-auto">
+        <div class="row py-3">
+            <div class="col-sm-10 mx-auto">
+                <div class="card  position-relative shadow-lg rounded-3 mt-5 md-5 pb-3 border border-0" style="min-height: 200px;">
+                <img src="../{{ r.picture }}" class="img-fluid rounded-circle profileimg position-absolute top-0 start-50 translate-middle p-2"/>
+                <h3 class="text-center username text-upper" style="font-size: 40px;">KRISH SINGH</h3>
+                <p class="text-center m-0">krrishsingh2042003@gmail.com</i>
+                   <i class="fa-brands fa-youtube ic"></i>
+                   <i class="fa-brands fa-linkedin ic"></i>
+                   <i class="fa-brands fa-instagram ic"></i>
+                </p>
+          <p class="w-75 mx-auto px-4 text-center">
+           <i class="fa-solid fa-map-marker ic"></i>{{r.address}}/{{r.pincode}}/{{r.landmark}}
+           <i class="fa-solid fa-phone ic"></i>{{r.mobile}}
+           <i class="fa-solid fa-key ic"></i>{{r.password}}
+           <i class="fa-solid fa-calendar ic"></i>{{r.regdate}}
+           <a onclick="demo()" href="#" class="w-25 d-block form-control bg-mycolor1 btn text-dark text-center mx-auto fw-bold my-2 " style="text-decoration: none;"><i class="fa-solid fa-pen-to-square"></i> Edit Profile</a>
+              </p>
+                </div>
+            </div>
+        </div> 
+    </div>
+    <div class="col-sm-6 mx-auto bg-light p-4 " id="editprofile">
+        <div class="row">
+            <div class="col-sm-12">
+                <form method="post" enctype="multipart/form-data">
+                    {% csrf_token %}
+                    <div class="form-floating mb-3">
+     <input type="text" value="{{ r.name }}" class="form-control" id="floatingInput" name="uname" placeholder="Name">
+    <label for="floatingInput">name</label>
+    </div>
+    </div>
+     <div class="form-floating mb-3">
+    <input type="password" value="{{ r.password }}" class="form-control" id="floatingPassword" name="upass" placeholder="Password">
+    <label for="floatingPassword">Password</label>
+    </div>
+       <div class="form-floating mb-3">
+     <input type="number" value="{{ r.mobile }}" class="form-control" id="floatingInput" name="umob" placeholder="Phone Number">
+    <label for="floatingInput">mob Number</label>
+    </div>
+    <div class="form-floating mb-3">
+    <input type="text" value="{{ r.address }}" class="form-control" id="floatingPassword" name="uaddress" placeholder="Address">
+    <label for="floatingPassword">full Address</label>
+    </div>
+       <div class="form-floating mb-3">
+     <input type="number" value="{{ r.pincode }}" class="form-control" id="floatingInput" name="upin" placeholder="Pin-code">
+    <label for="floatingInput">Pin-code</label>
+    </div>
+    <div class="form-floating mb-3">
+    <input type="text" value="{{ r.landmark }}" class="form-control" id="floatingPassword" name="umark" placeholder="Landmark">
+    <label for="floatingPassword">Landmark</label>
+    </div>
+       <div class="form-floating mb-3">
+     <input type="file" value="{{ r.picture }}" class="form-control" required id="floatingInput" name="upic" placeholder="Choose Profile Picture">
+    <label for="floatingInput">Profile Picture</label>
+    </div>
+   
+    <div><input type="submit" value="Update" class="form-control bg-mycolor1"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

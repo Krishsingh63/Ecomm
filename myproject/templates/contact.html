@@ -1,0 +1,35 @@
+{% extends 'base.html '%}
+{% load static%}
+
+{% block content%}
+<div class="row py-2">
+    <p class="fs-3 text-center">contact <b class="text-mycolor2">Us</b></p>
+    <div class="col-sm-8 mx-auto">
+        <div class="row py-3">
+            <div class="col-sm-6 contact p-5">
+                <form action="" method="post">
+                    {% csrf_token %}
+                    <input type="email" name="email" class="form-control mb-3 shadow-lg  " placeholder="Email..">
+                    <input type="password" name="passwd" class="form-control mb-3 shadow-lg  " placeholder="Password...">
+                    <input type="mobile" name="mob" class="form-control mb-3 shadow-lg  " placeholder="Mobile...">
+                    <input type="message" name="msg" class="form-control mb-3 shadow-lg  " placeholder="Message...">
+                    <input type="submit" value="submit" class="btn1 form-control mb-3 shadow-lg"
+                        style="background: #880e4f !important;">
+                </form>
+            </div>
+            <div class="col-sm-6 bgcontact p-5">
+                <p class="fs-5 ">contact <b class="text-mycolor-2">address :</b></p>
+                <p><i class="fa-solid fa-location-dot"></i> Sector 5 vikash nager, Ring road, lucknow 22602</p>
+                <p><i class="fa-solid fa-phone"></i> ‪+91-6307545439‬</p>
+                <p><i class="fa-solid fa-phone"></i> ‪+91-6307545439‬</p>
+                <i class="fa-brands fa-instagram "></i>
+                <i class="fa-brands fa-youtube "></i>
+                <i class="fa-brands fa-facebook "></i>
+                <i class="fa-brands fa-whatsapp "></i>
+                <i class="fa-brands fa-twitter "></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

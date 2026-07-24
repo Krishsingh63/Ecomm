@@ -1,0 +1,170 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="row py-2">
+  <div class="col-sm-12 text-center">
+    <div class="fs-3 text-center">Our <b class="text-mycolor1">Category</b></div>
+    <span class="text-center">Lorem ipsum dolor sit amet consectetur.</span>
+    <hr class="w-25 mx-auto" />
+  </div>
+</div>
+<!--<marquee  behavior="alternate">-->
+<div class="row bg-light py-2">
+  {% for r in cat %}
+  <!--Start category-->
+
+ 
+  <div class="col-sm-1 p-1">
+    <div class="card shadow-lg mb-2 border-0 p-1">
+      <a href="/product/?x={{ r.id }}" class="text-dark text-decoration-none">
+      <img src="../{{ r.picture }}" class="card-img-top" alt="" />
+      <p class="card-title bg-light text-center fw-bold">{{r.title}}</p>
+      </a>
+    </div>
+  </div>
+  <!--End category-->
+  {% endfor %}
+  </div>
+  <!-- Start Product -->
+  <div class="row pt-5" style="background: rgb(15, 65, 15); color: white;">
+    <div class="col-sm-12 text-center">
+      <div class="fs-3 text-center">Our <b class="text-mycolor1">Product</b></div>
+      <span class="text-center">Lorem ipsum dolor sit amet consectetur.</span>
+      <hr class="w-25 mx-auto" />
+    </div>
+  </div>
+  <div class="row" style="background: rgb(155, 239, 155);">
+    <div class="col-sm-12">
+     <div class="row">
+    {% for r in products %}
+    
+    <!--  start Product Card -->
+    <div class="col-sm-2 p-1 mt-3">
+      <div class="card shadow-lg p-1">
+        <span class="position-absolute top-0 start-50 translate-middle shadow-lg badge" style="background: rgb(233, 10, 10);">
+          <span class="text-light fw-bold fs-6">
+            <i class="fa-solid fa-indian-rupee-sign"></i>{{r.discounted_price }}/-</span></span>
+        <img src="../{{ r.picture }}"class="card-img-top" alt="" />
+        <p class="card-body">
+          <b>{{r.title}}</b><br />
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+            <span class="text-danger"><s>{{r.price}}</s></span><br/>
+            <span class="fw-bold">{{r.weight}}</span> 
+          
+        <div class="dflex">
+          <div class="input-group">
+            <span class="input-group-text fs-4 text-center" style="width: 35px !important; height:35px"id="btnm{{r.id}}" onclick="funm{{r.id}}()">-</span>
+            <input type="text" id="txtcart{{r.id}}" class="border border-1 text-center" value="0" style="width:60px !important; height: 35px;" />
+            <span class="input-group-text fs-4 text-center" style="width: 35px !important; height: 35px;"id="btnp{{r.id}}" onclick="funp{{r.id}}()">+</span>
+          </div><br/>
+          <input type="submit" class="btn btn-success  w-50 float-end d-block text-center" value="ADD" />
+        </div> 
+        </p>
+      </div>
+    </div>
+    <script>
+      var t{{r.id}}=document.getElementById("txtcart{{r.id}}");
+      var i{{r.id}}=0
+      function funp{{r.id}}( )
+      {
+      t{{r.id}}.value=i{{r.id}};
+      i{{r.id}}++;
+      
+     }
+      function funm{{r.id}}()
+      { 
+        if (i{{r.id}}>0)
+        {
+        i{{r.id}}--;
+        t{{r.id}}.value=i{{r.id}};
+         
+        }
+      }
+    </script>
+    <!-- end Product Card -->
+     {% endfor %}
+      </div>
+  </div>
+  </div>
+  <!-- End Product -->
+   <!---services start-->
+  <div class="row py-2">
+     <div class="col-sm-12 text-center">
+    <div class="fs-3 text-center">Our <b class="text-mycolor1">Services</b></div>
+    <span class="text-center">Lorem ipsum dolor sit amet consectetur.</span>
+    <hr class="w-25 mx-auto" />
+  </div>
+<div class="col-sm-10 mx-auto">
+  <div class="row py-3">
+    <!--- services card start-->
+    <div class="col-sm-3">
+      <div  class="card mx-auto shadow-lg p-2">
+        <div class="row g-0 ">
+          <div class="col-3">
+            <i class=" fa-solid fa-truck serviceic"></i>
+          </div>
+           <div class="col-9">
+            <span class="servicetext "><b>Free Shipping</b></span><br>
+            <span class="servicebtext">For all orders above 499/-</span>
+           </div>
+        </div>
+      </div>
+    </div>
+    <!--- services card  end -->
+       <!--- services card start-->
+    <div class="col-sm-3">
+      <div  class="card mx-auto shadow-lg p-2">
+        <div class="row g-0 ">
+          <div class="col-3">
+            <i class=" fa-solid fa-headset serviceic"></i>
+          </div>
+           <div class="col-9">
+            <span class="servicetext "><b>Technical Support</b></span><br>
+            <span class="servicebtext">mon-sat 24x6 available</span>
+           </div>
+        </div>
+      </div>
+    </div>
+    <!--- services card  end -->
+       <!--- services card start-->
+    <div class="col-sm-3">
+      <div  class="card mx-auto shadow-lg p-2">
+        <div class="row g-0 ">
+          <div class="col-3">
+            <i class=" fa-solid fa-clock serviceic"></i>
+          </div>
+           <div class="col-9">
+            <span class="servicetext "><b>Fastest Delivery</b></span><br>
+            <span class="servicebtext"> on time at your doorstep</span>
+           </div>
+        </div>
+      </div>
+    </div>
+    <!--- services card  end -->
+       <!--- services card start-->
+    <div class="col-sm-3">
+      <div  class="card mx-auto shadow-lg p-2">
+        <div class="row g-0 ">
+          <div class="col-3">
+            <i class=" fa-solid  fa-bag-shopping serviceic"></i>
+          </div>
+           <div class="col-9">
+            <span class="servicetext "><b>Return policy</b></span><br>
+            <span class="servicebtext">within 7 days--</span>
+           </div>
+        </div>
+      </div>
+    </div>
+    <!--- services card  end -->
+    
+    
+    
+  </div>
+
+</div>
+</div>
+ <!----->
+
+
+
+{% endblock %}

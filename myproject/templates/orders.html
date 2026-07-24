@@ -1,0 +1,8 @@
+{% extends 'base.html '%}
+{% load static%}
+
+{% block content%}
+{% if not request.session.email %}
+<script>alert("Please login/register to view your profile"); location.href='/login/'</script>
+{% endif %}
+{% endblock %}

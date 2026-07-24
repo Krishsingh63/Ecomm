@@ -1,0 +1,33 @@
+{% extends 'base.html '%}
+{% load static%}
+
+{% block content%}
+<style>
+.form-control,.btn1 {
+    height: 60px;
+    background: #a6a5a5 !important;
+    
+    
+    
+}    
+</style>
+<div class="row py-2">
+ <div class="fs-3 text-center"><i class="fa-solid fa-user"></i> SIGN<b class="text-mycolor1">IN.
+    </b>
+    <hr class="w-25 mx-auto">
+    </div>
+    </div>
+<div class="row-login">
+    <div class="col-sm-6 mx-auto p-5 bg-light">
+        <form method="post">
+            {% csrf_token %}
+            <input type="email" name="email" required class="form-control mb-3 shadow-lg" name="email" placeholder="Email">
+            <input type="password" name="passwd" required class="form-control mb-3 shadow-lg" name="passwd" placeholder="Password">
+            <input type="submit" class="btn1 bg-mycolor1 shadow-lg form-control" style="background: #0ea51b !important;" value="Login"/>
+           <!-- href="/logout/"--> 
+        </form>
+    </div>
+</div>
+
+
+{% endblock %}

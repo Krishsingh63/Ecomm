@@ -1,0 +1,77 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<div class="row">
+     <div class="col-sm-12 text-center" style="background: rgb(9, 56, 9); color: white;">
+      <div class="fs-3 text-center">Our <b class="text-mycolor1">Latest Product</b></div>
+      <span class="text-center">Lorem ipsum dolor sit amet consectetur.</span>
+      <hr class="w-25 mx-auto" />
+    </div>
+</div>
+<diV class="row">
+    <div class="col-sm-3">
+        <ul class="list-group">
+            <li class="list-group-item bg-mycolor1 text-dark">OUR <b>TOP Categories</b></li>
+            {% for r in categories %}
+             <li class="list-group-item bg-mycolor1 text-dark">
+              <a href="/product/?x={{ r.id }}" class="text-dark text-decoration-none">
+              <img src="../{{ r.picture }}" style="height: 80px; width: 80px;" class="img-thumbnail rounded-circle" ><b> - {{r.title}}</b></a></li>
+             {% endfor %}
+             <li class="list-group-item text-center bg-mycolor1 text-dark fs-5">
+              <a href="/product/" style="text-decoration: none ;color: black;"><b>Click to view all categories</b></a>
+             </li>
+        </ul>
+    </div>
+    <div class="col-sm-9" style="background: rgb(143, 242, 143);" >
+     <div class="row mx-auto " >
+    {% for r in products %}
+    <!--  start Product Card -->
+    <div class="col-sm-3 p-1">
+      <div class="card shadow-lg p-1">
+        <span class="position-absolute top-0 start-50 translate-middle shadow-lg badge" style="background: rgb(233, 10, 10);">
+          <span class="text-light fw-bold fs-6">
+            <i class="fa-solid fa-indian-rupee-sign"></i>{{r.discounted_price }}/-</span></span>
+        <img src="../{{ r.picture }}"class="card-img-top" alt="" />
+        <p class="card-body">
+          <b>{{r.title}}</b><br />
+          <span>
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+            <span class="text-danger"><s>{{r.price}}</s></span><br>
+            <span class="fw-bold">{{r.weight}}</span> </span>
+        <div class="mx-auto">
+          <div class="input-group">
+            <span class="input-group-text fs-4 text-center" style="width: 35px !important; height:35px"id=" btnm{{r.id}}" onclick="funm{{r.id}}()">-</span>
+            <input type="text" id="txtcart{{r.id}}" class="border border-1 text-center" value="0" style="width:60px !important; height: 35px;" />
+            <span class="input-group-text fs-4 text-center" style="width: 35px !important; height: 35px;"id="btnp{{r.id}}" onclick="funp{{r.id}}()">+</span>
+          </div><br/>
+          <input type="submit" class="btn btn-success  w-50 float-end d-block text-center" value="ADD" />
+        </div> 
+        </p>
+      </div>
+    </div>
+    <script>
+      var t{{r.id}}=document.getElementById("txtcart{{r.id}}");
+      var i{{r.id}}=0
+      function funp{{r.id}}( )
+      {
+      t{{r.id}}.value=i{{r.id}};
+      i{{r.id}}++;
+      
+     }
+      function funm{{r.id}}()
+      { 
+        if (i{{r.id}}>0)
+        {
+        i{{r.id}}--;
+        t{{r.id}}.value=i{{r.id}};
+         
+        }
+      }
+    </script>
+    <!-- end Product Card -->
+     {% endfor %}
+      </div>
+</diV>
+{% endblock %}

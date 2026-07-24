@@ -1,0 +1,120 @@
+<!-- SLIDER SECTION START -->
+    
+    <div class="row slider">
+
+      <div class="col-sm-10 mx-auto">
+        <div class="row">
+          <div class="col-sm-7 pt-5">
+   <div class="fs-1 text-center text-light text-uppercase mt-5"> Welcome to TECH <B class="text-mycolor1">HUB <i class="fa-solid fa-graduation-cap"></i></B></div>
+
+   <div class="text-center text-light">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores voluptas, maxime cum dolores ullam provident pariatur dolorem aliquam consectetur minus.</div>
+   <a href="#" class="btn bg-mycolor1 mx-auto text-light d-block w-25 mt-5 rounded-pill"   >Register Now</a>
+
+          </div>
+          <div class="col-sm-5 login  my-5 p-5">
+          <span class="position-absolute top-0  translate-middle start-50 bg-mycolor1 p-2 py-2 px-3 fs-4 text-light rounded-pill  border border-2 border-light" >Contact Us</span>
+   <form method="post">
+    {% csrf_token %}
+    <!-- form control use krte hai text ko responsive krne ke liye -->
+    <input  type="text" class="form-control txt" required placeholder="Name.." name="name"/>
+     
+      <input  type="email" class="form-control txt" required placeholder="Email.." name="email"/>
+      <input  type="number" class="form-control txt" required placeholder="Mobile.." name="mob"/>
+      <textarea  name="msg" class="form-control ta" placeholder="Message" required></textarea>
+
+      <input type="submit" value="Save" class="form-control bg-mycolor1 btn1">
+   </form>   
+   
+
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+    <!-- about us section start -->
+    <div class="row aboutus">
+
+      <p class="text-center fs-3">About <b class="text-mycolor1">Us</b> </p>
+<div class="col-sm-10 mx-auto">
+  <div class="row">
+    <div class="col-sm-6">
+      <img class="img-thumbnail w-100 imgabout" src="{% static 'images/c.jpg' %}" alt="">
+    </div>
+    <div class="col-sm-6">
+      <p class="p-3 aboutcontent">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem ducimus aliquid consectetur adipisci ipsam commodi nostrum expedita ratione laudantium. Voluptas, sapiente! Facere provident doloribus eius unde? Laborum fuga repellat libero.</p>
+      <p class="px-3 aboutcontent ">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nostrum, eos. Vero esse alias ex illo quas deleniti maiores sunt necessitatibus.</p>
+    </div>
+  </div>
+</div>
+
+    </div>
+    <!-- About us section end  -->
+
+    <!-- services section start -->
+    <div class="row services py-3">
+ <p class="text-center fs-3"> Our<b class="text-mycolor1">Services</b> </p>
+ <div class="col-sm-10 mx-auto">
+  <div class="row">
+    <!-- services section  card start -->
+    <div class="col-sm-3">
+      <div class="card mx-auto shadow-lg">
+  <img src="{% static 'images/a.jpg' %}" class="card-img-top img-fluid im" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Summer Training</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Know More</a>
+  </div>
+</div>
+    </div>
+   <!-- services section card end -->
+      <!-- services section  card start -->
+    <div class="col-sm-3">
+      <div class="card mx-auto shadow-lg">
+  <img src="{% static 'images/a.jpg' %}" class="card-img-top  img-fluid im" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Summer Training</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Know More</a>
+  </div>
+</div>
+    </div>
+   <!-- services section card end -->
+      <!-- services section  card start -->
+    <div class="col-sm-3">
+      <div class="card mx-auto shadow-lg">
+  <img src="{% static 'images/a.jpg' %}" class="card-img-top  img-fluid im" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Summer Training</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Know More</a>
+  </div>
+</div>
+    </div>
+   <!-- services section card end -->
+      <!-- services section  card start -->
+    <div class="col-sm-3">
+
+      
+      <div class="card mx-auto shadow-lg">
+  <img src="{% static 'images/a.jpg' %}" class="card-img-top  img-fluid im" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Summer Training</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Know More</a>
+  </div>
+</div>
+    </div>
+   <!-- services section card end -->
+    
+  </div>
+ </div>
+   
+    </div>
+    <!-- services section end -->
+    
+    <div class="row product"></div>
+    <div class="row intro"></div>
+    <div class="row contactus"></div>
+  -

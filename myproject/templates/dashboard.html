@@ -1,0 +1,432 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="{% static 'css/bootstrap.css' %}">
+  <link rel="stylesheet" href="{% static 'css/all.css' %}">
+  <script src="{% static 'js/bootstrap.bundle.js' %}" ></script>
+  <style>
+    .bg-mycolor1{
+      background-color:#54b226;
+    }
+    .bg-mycolor2{
+      background-color:#f8cb46;
+    }
+    .text-mycolor1{
+      color: #54b226;
+    }
+    .text-mycolor2{
+      color:#f8cb46;
+    }
+    .ic{
+      color: #f8cb46;
+      height: 28px;
+      width: 28px;
+      border: 2px solid #f8cb46;
+      text-align: center;
+      line-height: 28px;
+    }
+    .ic:hover{
+      transform:rotate(360deg);
+      transition: 1s;
+      background-color: #F50057;
+      color: white;
+    }
+    #menu{
+      background-color: transparent !important;
+    }
+    #menu ul li a{
+      color: white !important;
+    }
+    .slider{
+      min-height: 450px;
+      background:linear-gradient(45deg,rgba(0,0,0,.5),rgba(245,0,87,.5)),
+      url("{% static 'images/d.jpg' %}");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment:fixed;
+    }
+    .aboutcontent{
+      font-size: 18px;
+    }
+    .im{
+      height: 150px;
+    }
+    .imgpic{
+      transition: 2s;
+      height: 200px;
+      width: 100%;
+    }
+    .imgpic:hover{
+      transform:scale(1.1);
+      transition: 2s;
+    }
+    .ufooter{
+      min-height: 250px;
+      background-color: black;
+    }
+    .bfooter{
+      height: 50px;
+      background-color: black;
+    }
+    .imgteam{
+     height: 300px;
+     
+
+    }
+    .imgabout{
+      height: 250px;
+    }
+    .catic{
+      height: 60px;
+      width: 60px;
+      font-size: 30px;
+     
+      border: 1px solid black;
+      border-radius: 7px;
+      line-height: 60px;
+      transition: 2s;
+    }
+    .catic:hover{
+      background-color: #F50057;
+      color: white;
+      transition: 2s;
+    }
+
+    .catimg{
+      height: 150px;
+    }
+    .pupularcat:hover{
+      transform:scale(1.1);
+      border: none;
+      transition: 2s;
+    }
+     .pupularcat{
+      border: 0px;
+      transition: 2s;
+     }
+     .txt{
+      height: 50px;
+      margin-bottom: 4%;
+      background: transparent !important;
+      border: none !important;
+      border-bottom: 2px solid white !important;
+      border-radius: 0px !important;
+     }
+     .ta{
+      height: 100px;
+      border-radius: 0px !important;
+      margin-bottom: 4%;
+      background: transparent !important;
+      border: none !important;
+      border-bottom: 2px solid white !important;
+     }
+     ::placeholder{
+      color: white !important;
+     }
+     .btn1{
+      height: 50px !important;
+      color: white !important;
+     }
+     .login{
+      background: rgba(0,0,0,.3);
+      backdrop-filter: blur(5px);
+     }
+
+     #verticalmenu ul li {
+      list-style-type: none;
+      padding-left: 10px;
+      margin-bottom: 10px;
+     }
+     #verticalmenu ul li a{
+      text-decoration: none;
+      color: white;
+      font-size: 20px;
+     }
+     .dashboardic{
+      height: 50px;
+      width: 50px;
+      border-radius: 7px;
+      font-size: 25px;
+      line-height: 40px;
+      padding: 5px;
+
+     }
+     .dashdiv{
+      margin-top: 35px;
+      margin-bottom: 15px;
+
+     }
+     #dashboard a{
+      text-decoration: none;
+     }
+     .dashboardcard:hover {
+      transform: scale(1.1);
+      transition: 2s;
+     }
+     .dashboardcard{
+      transition: 2s;
+     }
+  </style>
+</head>
+<body>
+  <div class="container-fluid">
+<!-- start header section -->
+    <div class="row header">
+      <div class="col-sm-1"></div>
+      <div class="col-sm-10 py-4">
+        <div class="row ">
+          <div class="col-sm-3">
+            <div class="fs-2">TECH <b class="text-mycolor1">HUB <i class="fa-solid fa-graduation-cap"></i>  </b></div>
+          </div>
+          <div class="col-sm-2"><i class="fa-solid fa-envelope ic"></i>
+            <b>Mail Us</b> <br>
+            nm145041@gmail.com
+          </div>
+          <div class="col-sm-2">
+             <i class="fa-solid fa-phone ic"></i>
+            <b>Call Us</b> <br>
+           +918931846046
+          </div>
+          <div class="col-sm-3 pt-2">
+            <i class="fa-brands fa-square-facebook ic"></i>
+            <i class="fa-brands fa-square-twitter ic"></i>
+            <i class="fa-brands fa-square-youtube ic"></i>
+            <i class="fa-brands fa-linkedin ic"></i>
+            <i class="fa-brands fa-instagram ic"></i>
+          </div>
+          <div class="col-sm-2">
+            <a href="/cart/" class="btn bg-mycolor1 text-light">
+              <span class="position-absolute ">3</span>
+              <i class="fa-solid fa-cart-shopping"></i>
+              Cart 
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-1"></div>
+    </div>
+<!-- end header section -->
+
+<!-- menu section start -->
+     <!-- 
+      <div class="col-sm-10 mx-auto">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary" id="menu">
+  <div class="container-fluid">
+   
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/index/"><i class="fa-solid fa-house"></i> Home</a>
+        </li>
+
+       
+        <li class="nav-item">
+          <a class="nav-link" href="/product/">Product</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/category/">category</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/register/">register</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/contact/">Help & Support</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/orders/">My orders</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" href="/profile/">My profile</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" href="/gallery/">Gallery</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/login/"> <i class="fa-solid fa-laptop"></i> login</a>
+        </li>
+      </ul>
+     
+    </div>
+  </div>
+</nav>
+      </div>
+    </div>
+ -->
+    <!-- menu ending section -->
+     <!---vertical menu start -->
+     <div class="row bg-warning">
+        <div class="col-sm-12">
+            <a class="btn " data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">
+  <i class="fa-solid fa-bars"></i>
+</a>
+
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasExampleLabel">Offcanvas</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body bg-warning" id="verticalmenu">
+  <ul>
+    <li>
+       <a href="#"><i class="fa-solid fa-house"></i>Home</a><br>  
+        <a href="#"><i class="fa-solid fa-about"></i>About</a><br>
+       <a href="#"><i class="fa-solid fa-detail"></i>details</a><br>
+        <a href="#"><i class="fa-solid fa-cart"></i>Cart</a><br>
+        <a href="#"><i class="fa-solid fa-detail"></i>Details</a><br>
+        <a href="#"><i class="fa-solid fa-product"></i>Product</a>
+        
+    </li>
+  </ul>
+ 
+  </div>
+</div>
+        </div>
+     </div>
+     <!--vertical menu end-->
+<!---dashboard start-->
+     <div class="row py-2">
+      <p class="fs-3 text-center">welcome <b class="text-warning">Ashu Dubey</b></p>
+      <div class="col-sm-10 mx-auto">
+        <div class="row py-3">
+        <!--dashboard card start-->
+        <div class=" col-sm-3 md-2" id="dashboard">
+          <a href="#" >
+          <div class="card mx-auto shadow-lg border border-0 w-75 rounded-4 dashboardcard">
+            <div class="text-center dashdiv"><i class="fa-solid fa-user dashboardic " style="background:#f8cb46;"></i></div>
+            <h4 class="text-center md-5 ">Profile</h4>
+          </div>
+          </a>
+        </div>
+          <!--dashboard card end -->
+               <!--dashboard card start-->
+        <div class=" col-sm-3 md-2" id="dashboard">
+          <a href="#" >
+          <div class="card mx-auto shadow-lg border border-0 w-75 rounded-4 dashboardcard">
+            <div class="text-center dashdiv"><i class="fa-solid fa-user dashboardic " style="background:#78e795;"></i></div>
+            <h4 class="text-center md-5 ">Profile</h4>
+          </div>
+          </a>
+        </div>
+          <!--dashboard card end -->
+               <!--dashboard card start-->
+        <div class=" col-sm-3 md-2" id="dashboard">
+          <a href="#" >
+          <div class="card mx-auto shadow-lg border border-0 w-75 rounded-4 dashboardcard">
+            <div class="text-center dashdiv"><i class="fa-solid fa-user dashboardic " style="background:#7074e7;"></i></div>
+            <h4 class="text-center md-5 ">Profile</h4>
+          </div>
+          </a>
+        </div>
+          <!--dashboard card end -->
+               <!--dashboard card start-->
+        <div class=" col-sm-3 md-2" id="dashboard">
+          <a href="#" >
+          <div class="card mx-auto shadow-lg border border-0 w-75 rounded-4 dashboardcard">
+            <div class="text-center dashdiv"><i class="fa-solid fa-user dashboardic " style="background:#f5707f;"></i></div>
+            <h4 class="text-center md-5 ">Profile</h4>
+          </div>
+          </a>
+        </div>
+          <!--dashboard card end -->
+      </div>
+        <div class="row py-3">
+        <!--dashboard card start-->
+        <div class=" col-sm-3 md-2" id="dashboard">
+          <a href="#" >
+          <div class="card mx-auto shadow-lg border border-0 w-75 rounded-4 dashboardcard">
+            <div class="text-center dashdiv"><i class="fa-solid fa-user dashboardic " style="background:#18d0ed;"></i></div>
+            <h4 class="text-center md-5 ">Profile</h4>
+          </div>
+          </a>
+        </div>
+          <!--dashboard card end -->
+               <!--dashboard card start-->
+        <div class=" col-sm-3 md-2" id="dashboard">
+          <a href="#" >
+          <div class="card mx-auto shadow-lg border border-0 w-75 rounded-4 dashboardcard">
+            <div class="text-center dashdiv"><i class="fa-solid fa-user dashboardic " style="background:#79e1c0;"></i></div>
+            <h4 class="text-center md-5 ">Profile</h4>
+          </div>
+          </a>
+        </div>
+          <!--dashboard card end -->
+               <!--dashboard card start-->
+        <div class=" col-sm-3 md-2" id="dashboard">
+          <a href="#" >
+          <div class="card mx-auto shadow-lg border border-0 w-75 rounded-4 dashboardcard">
+            <div class="text-center dashdiv"><i class="fa-solid fa-user dashboardic " style="background:#a4af0d;"></i></div>
+            <h4 class="text-center md-5 ">Profile</h4>
+          </div>
+          </a>
+        </div>
+          <!--dashboard card end -->
+               <!--dashboard card start-->
+        <div class=" col-sm-3 md-2" id="dashboard">
+          <a href="#" >
+          <div class="card mx-auto shadow-lg border border-0 w-75 rounded-4 dashboardcard">
+            <div class="text-center dashdiv"><i class="fa-solid fa-user dashboardic " style="background:#8761d4;"></i></div>
+            <h4 class="text-center md-5 ">Profile</h4>
+          </div>
+          </a>
+        </div>
+          <!--dashboard card end -->
+      </div>
+     </div>
+     </div>
+     <!---dashboard end-->
+
+    {% block content %}
+
+
+    {% endblock %}
+
+ <div class="row ufooter">
+      <div class="col-sm-10 mx-auto">
+        <div class="row p-4">
+          <div class="col-sm-3 ps-3 text-light">
+            <h5>About Website</h5>
+            <p style="font-size: 12px;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi rerum maxime temporibus fugiat deleniti cupiditate blanditiis magni tempore ipsum sapiente.</p>
+          </div>
+          <div class="col-sm-3 text-light ps-5">
+            <p><i class="fa-solid fa-arrow-right"></i> Home</p>
+            <p><i class="fa-solid fa-arrow-right"></i> About Us</p>
+            <p><i class="fa-solid fa-arrow-right"></i>Our Team</p>
+            <p><i class="fa-solid fa-arrow-right"></i> Our Services</p>
+            <p><i class="fa-solid fa-arrow-right"></i> Contact Us</p>
+          </div>
+           <div class="col-sm-3 text-light ps-5">
+            <p><i class="fa-solid fa-arrow-right"></i> Home</p>
+            <p><i class="fa-solid fa-arrow-right"></i> About Us</p>
+            <p><i class="fa-solid fa-arrow-right"></i>Our Team</p>
+            <p><i class="fa-solid fa-arrow-right"></i> Our Services</p>
+            <p><i class="fa-solid fa-arrow-right"></i> Contact Us</p>
+          </div>
+          <div class="col-sm-3 text-light">
+            <h5>Get in Touch</h5>
+            <p><i class="fa-solid fa-location-dot"></i> Sector 5 Vikas Nagar , Tedhi Pulia ,Ring Road , Lucknow 226022</p>
+            <p><i class="fa-solid fa-phone"></i> +91,8542975045</p>
+            <p><i class="fa-solid fa-phone"></i> +91,6388598509</p>
+            <p><i class=" fa-brands fa-square-facebook"></i>
+            <i class=" fa-brands fa-instagram ps-3"></i>
+            <i class=" fa-brands fa-linkedin ps-3"></i>
+            <i class=" fa-brands fa-square-twitter ps-3"></i>
+            <i class=" fa-brands fa-whatsapp ps-3"></i></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row bfooter text-light text-center">
+      <span style="line-height: 50px;">Develop By Er Suraj Mishra &copy;<a href="https://www.techpile.in" target="_blank">Techpile Technology</a></span>
+    </div>
+
+  </div>
+</body>
+</html>
